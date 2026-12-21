@@ -1,5 +1,9 @@
 # Introduction to Git
 
+`github-skills` · `git` · `version-control`
+
+> Sigue un cambio desde su rama de trabajo hasta la comparación con la rama principal.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey JosueRBorja!
